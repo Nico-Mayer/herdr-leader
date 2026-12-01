@@ -26,3 +26,6 @@ tmp/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Written by Herdr into a linked mod folder
+mods/*/gpui-kit.d.ts
