@@ -20,7 +20,7 @@ A [Herdr](https://herdr.dev) mod that adds a leader key. Press the leader, see t
 | `a` then `j k 1-9` | agent: next, previous, go to |
 | `b` / `f` / `d` | sidebar / Files panel / Changes panel |
 | `c` | command palette |
-| `g` / `e` | lazygit / Helix (need those mods) |
+| `g` / `e` / `y` | lazygit / Helix / Yazi (need those mods) |
 
 Repeatable keys keep the list open. Backspace goes back from a sub-menu. Esc, an unknown key or a click outside closes the list.
 

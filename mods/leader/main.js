@@ -60,6 +60,7 @@ const MODES = {
       { keys: ["c"], label: "Command palette", cmd: () => ["app.palette"] },
       { keys: ["g"], label: "Lazygit", cmd: () => ["mod.open", { name: "lazygit" }] },
       { keys: ["e"], label: "Helix", cmd: () => ["mod.open", { name: "helix" }] },
+      { keys: ["y"], label: "Yazi", cmd: () => ["mod.open", { name: "yazi" }] },
     ],
   },
   move: {
