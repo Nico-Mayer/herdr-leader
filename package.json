@@ -1,0 +1,15 @@
+{
+  "name": "herdr-leader",
+  "version": "0.1.0",
+  "description": "A leader key menu for Herdr with Helix-style window keys",
+  "private": true,
+  "type": "module",
+  "keywords": [
+    "herdr",
+    "herdr-mod",
+    "leader"
+  ],
+  "scripts": {
+    "check": "herdr-app check mods/leader"
+  }
+}
